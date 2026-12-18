@@ -1,0 +1,11 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Булка и зерно — кофейня и пекарня</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script>
+<header><a href="#" class="logo">✽ Булка и зерно</a><nav><a href="#menu">Меню</a><a href="#about">О кофейне</a></nav><button id="bag">Корзина · 0</button></header>
+<main><article><small>КОФЕЙНЯ & ПЕКАРНЯ</small><h1>Утро<br> <i>со вкусом</i></h1><p>Печём круассаны к восьми, варим кофе до девяти вечера. Заходите на чашку и тёплую булку.</p><a class="btn" href="#menu">Собрать свой кофе　↓</a></article><figure><img src="coffee.webp" alt="Капучино в жёлтой чашке и свежий круассан"><a href="#menu" class="stamp">Кофе<br>+ булка<br>от 410 ₽</a></figure></main>
+<section id="menu"><small>ИЗ КОФЕЙНИ И ПЕЧИ</small><h2>Наше меню</h2><div id="list"></div></section>
+<footer id="about"><div><h2>Булка и зерно</h2><p>Небольшая кофейня с собственной пекарней. С утра в витрине классические круассаны, к обеду достаём из печи булочки с корицей.</p></div><div>Ежедневно с 8:00 до 21:00<p>Демо кофейни · Цены для примера</p><a href="#">Наверх ↑</a></div></footer>
+<dialog id="builder"><form><button type="button" class="close" aria-label="Закрыть">×</button><h3></h3>
+<label>Объём<select><option value="0">250 мл</option><option value="60">350 мл (+60 ₽)</option></select></label>
+<label>Молоко<select><option value="0">Классическое</option><option value="50">Овсяное (+50 ₽)</option><option value="50">Кокосовое (+50 ₽)</option></select></label>
+<label>Сироп<select><option value="0">Без сиропа</option><option value="30">Ваниль (+30 ₽)</option><option value="30">Карамель (+30 ₽)</option></select></label>
+<button class="btn" id="add"></button></form></dialog>
+<dialog id="cart"><button class="close" aria-label="Закрыть">×</button><h3>Ваша корзина</h3><div id="items"></div><p id="sum"></p><p>Покажите список бариста. Это демо, заказ никуда не отправляется.</p><button class="btn closeCart">Вернуться в меню</button></dialog></html>
